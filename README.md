@@ -35,9 +35,9 @@ This project demonstrates how to open and close modals via buttons, overlay clic
 
 ## 🌐 Live Demo
 
-🔗 **GitHub Pages:**
+## 🔗 **GitHub Pages:**
 
----
+[https://gaurav-j-lad.github.io/Show-Modal](https://gaurav-j-lad.github.io/Show-Modal)
 
 ## 📧 Let's Connect
 
